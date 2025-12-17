@@ -26,18 +26,12 @@ const menuData = [
   { category: "Coffee", name: "Americano", desc: "Espresso dengan air panas, rasa bold", price: "Rp 15.000,00",img:"../img/americano-nobacground.jpeg" },
   { category: "Coffee", name: "Espresso", desc: "Kopi hitam pekat satu shot", price: "Rp 12.000,00",img:"../img/espresso-coffee-no-background.webp" },
   { category: "Coffee", name: "Cafe Latte", desc: "Espresso dengan susu creamy", price: "Rp 20.000,00",img:"../img/coffe-latte-homemade.png" },
-  { category: "Coffee", name: "Cappuccino", desc: "Latte dengan foam lebih banyak", price: "Rp 20.000.00",img:"../img/cappuccino-005.jpg." },
+  { category: "Coffee", name: "Cappuccino", desc: "Latte dengan foam lebih banyak", price: "Rp 20.000.00",img:"../img/cappucino.jpeg" },
   { category: "Coffee", name: "Coffee Butter", desc: "Coffee dengan campuran butter", price: "Rp 15.000,00",img:"../img/butter-coffee.jpg" },
-  { category: "manual-filter", name: "V60", desc: "Coffee dengan campuran butter", price: "Rp 25.000,00",img:"../img/V60.png" },
-  { category: "manual-filter", name: "V60 Japanese", desc: "Coffee dengan campuran butter", price: "Rp 25.000,00" },
-  { category: "manual-filter", name: "Tubruk", desc: "Coffee dengan campuran butter", price: "Rp 12.000,00" },
-  { category: "manual-filter", name: "vietnam drip", desc: "Coffee dengan campuran butter", price: "Rp 18.000,00" },
-  { category: "es", name: "es Matcha Latte", desc: "Matcha premium dengan susu", price: "Rp 22.000" },
-  { category: "es", name: "Matcha Latte", desc: "Matcha premium dengan susu", price: "Rp 22.000" },
-  { category: "es", name: "Matcha Latte", desc: "Matcha premium dengan susu", price: "Rp 22.000" },
-  { category: "Tea", name: "Black Tea", desc: "Teh hitam original fresh", price: "Rp 12.000" },
-  { category: "Tea", name: "Lemon Tea", desc: "Teh lemon segar", price: "Rp 16.000" },
-  { category: "Snack", name: "French Fries", desc: "Kentang goreng crispy", price: "Rp 19.000" }
+  { category: "manual-filter", name: "V60", desc: "V60 menawarkan kontrol penuh di proses penyeduhan, jadi kamu bisa berexperimen", price: "Rp 25.000,00",img:"../img/V60.png" },
+  { category: "manual-filter", name: "V60 Japanese", desc: "V60 dan Japanese iced coffee menghasilkan profil rasa yang berbeda meskipun menggunakan biji kopi yang sama: ", price: "Rp 25.000,00",img:"../img/v60-japanii.jpg" },
+  { category: "manual-filter", name: "Tubruk", desc: "Kopi tubruk adalah kopi yang dibuat dengan cara menumbuk kasar biji kopi dan menyeduhnya langsung dalam air panas. Kesederhanaan dan keaslian rasa menjadi ciri khas kopi tubruk, membuatnya digemari oleh banyak orang", price: "Rp 12.000,00",img:"../img/tubruk.jpeg" },
+  { category: "manual-filter", name: "vietnam drip", desc: "Keistimewaan dari Vietnam Drip adalah rasa kopi yang kuat dan pekat. Selain itu, kopi ini juga memiliki aroma yang khas dan unik. Meskipun rasa kopi Vietnam Drip cukup kuat, namun kopi ini tidak terlalu pahit atau asam.", price: "Rp 18.000,00",img:"../img/vietnam-drip.jpeg" },
 ];
 
 // Variabel kontrol
@@ -110,5 +104,3 @@ dots.forEach((dot, i) => {
   });
 });
 
-// Set awal
-updateSlider(index);
